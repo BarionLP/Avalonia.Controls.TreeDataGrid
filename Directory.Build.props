@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <PropertyGroup>
-    <AvaloniaVersion>12.1.4</AvaloniaVersion>
-    <AvaloniaSamplesVersion>12.1.4</AvaloniaSamplesVersion>
+    <AvaloniaVersion>12.1.6</AvaloniaVersion>
+    <AvaloniaSamplesVersion>12.1.6</AvaloniaSamplesVersion>
   </PropertyGroup>
 </Project>
